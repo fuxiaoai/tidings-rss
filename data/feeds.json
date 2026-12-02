@@ -1,6 +1,7 @@
 {
   "version": 1,
   "generated_at": "2026-08-13",
+  "modified_at": "2026-12-02",
   "validation": {
     "engine": "Tidings parseFeedUrl",
     "criteria": "Chinese independent blogs passed three parser rounds, had at least two dated posts and updated within 180 days; retained catalog feeds passed two current parser rounds. WeChat additions passed two two-second time-to-first-byte probes, Tidings parsing, and a 180-day freshness check. Community additions passed three current Tidings parser rounds and exposed recently dated discussions. Security, technology-media, and weekly additions passed three current Tidings parser rounds and an editorial relevance review. The Top 200 is a balanced subset whose 307-candidate pool was checked three times; every published feed returned articles and real publication dates in all three Tidings parser rounds.",
@@ -172,8 +173,8 @@
     {
       "id": "0556400e581e",
       "title": "cs.CL updates on arXiv.org",
-      "feed_url": "https://export.arxiv.org/rss/cs.CL",
-      "site_url": "http://rss.arxiv.org/rss/cs.CL",
+      "feed_url": "https://rss.arxiv.org/rss/cs.CL",
+      "site_url": "https://arxiv.org/list/cs.CL/recent",
       "category": "Artificial Intelligence",
       "kind": "article",
       "language": "en",
@@ -188,15 +189,15 @@
         "awesome-rsshub-routes",
         "manual"
       ],
-      "validated_at": "2026-08-12",
-      "latest_item_at": "2026-08-12T04:00:00Z",
+      "validated_at": "2026-12-02",
+      "latest_item_at": "2026-12-02T05:00:00Z",
       "description": "Artificial Intelligence 订阅源"
     },
     {
       "id": "f16b7d8a335b",
       "title": "cs.CV updates on arXiv.org",
-      "feed_url": "https://export.arxiv.org/rss/cs.CV",
-      "site_url": "http://rss.arxiv.org/rss/cs.CV",
+      "feed_url": "https://rss.arxiv.org/rss/cs.CV",
+      "site_url": "https://arxiv.org/list/cs.CV/recent",
       "category": "Artificial Intelligence",
       "kind": "article",
       "language": "en",
@@ -211,15 +212,15 @@
         "awesome-rsshub-routes",
         "manual"
       ],
-      "validated_at": "2026-08-12",
-      "latest_item_at": "2026-08-12T04:00:00Z",
+      "validated_at": "2026-12-02",
+      "latest_item_at": "2026-12-02T05:00:00Z",
       "description": "Artificial Intelligence 订阅源"
     },
     {
       "id": "6828bdd04b0a",
       "title": "cs.LG updates on arXiv.org",
-      "feed_url": "https://export.arxiv.org/rss/cs.LG",
-      "site_url": "http://rss.arxiv.org/rss/cs.LG",
+      "feed_url": "https://rss.arxiv.org/rss/cs.LG",
+      "site_url": "https://arxiv.org/list/cs.LG/recent",
       "category": "Artificial Intelligence",
       "kind": "article",
       "language": "en",
@@ -234,8 +235,8 @@
         "awesome-rsshub-routes",
         "manual"
       ],
-      "validated_at": "2026-08-12",
-      "latest_item_at": "2026-08-12T04:00:00Z",
+      "validated_at": "2026-12-02",
+      "latest_item_at": "2026-12-02T05:00:00Z",
       "description": "Artificial Intelligence 订阅源"
     },
     {
@@ -1955,7 +1956,7 @@
     {
       "id": "0f0675d954f8",
       "title": "Blog — Philo Li",
-      "feed_url": "http://lulalap.com/atom.xml",
+      "feed_url": "https://philoli.com/rss.xml",
       "site_url": "https://philoli.com/",
       "description": "主要写编程、随笔。",
       "category": "Engineering & Technology",
@@ -1970,8 +1971,8 @@
       "sources": [
         "chinese-independent-blogs"
       ],
-      "validated_at": "2026-08-12",
-      "latest_item_at": "2026-07-05T12:00:00Z"
+      "validated_at": "2026-12-02",
+      "latest_item_at": "2026-10-12T12:00:00Z"
     },
     {
       "id": "56273ddd55d9",
@@ -2633,8 +2634,8 @@
     {
       "id": "60c0fbeaebef",
       "title": "Frytea",
-      "feed_url": "https://www.frytea.com/index.xml",
-      "site_url": "https://frytea.com/",
+      "feed_url": "https://blog.frytea.com/feed",
+      "site_url": "https://blog.frytea.com/",
       "description": "主要写编程、思考、高效。",
       "category": "Engineering & Technology",
       "kind": "article",
@@ -2648,8 +2649,8 @@
       "sources": [
         "chinese-independent-blogs"
       ],
-      "validated_at": "2026-08-12",
-      "latest_item_at": "2026-05-29T07:20:00Z"
+      "validated_at": "2026-12-02",
+      "latest_item_at": "2026-11-14T02:34:23Z"
     },
     {
       "id": "43ad6c864e87",
@@ -2799,7 +2800,7 @@
     {
       "id": "3fc4bcf7d030",
       "title": "https://blog.fivest.one/feed",
-      "feed_url": "http://blog.fivest.one/feed",
+      "feed_url": "https://blog.fivest.one/feed",
       "site_url": "https://blog.fivest.one",
       "description": "主要写生活、吐槽、文艺、社会。",
       "category": "Engineering & Technology",
@@ -2814,8 +2815,8 @@
       "sources": [
         "chinese-independent-blogs"
       ],
-      "validated_at": "2026-08-12",
-      "latest_item_at": "2026-07-28T06:10:50Z"
+      "validated_at": "2026-12-02",
+      "latest_item_at": "2026-11-25T01:32:06Z"
     },
     {
       "id": "a9cbc757d80a",
@@ -3049,7 +3050,7 @@
     {
       "id": "8913715f4def",
       "title": "jdjwzx233的博客",
-      "feed_url": "https://www.jdjwzx233.cn/atom.xml",
+      "feed_url": "https://jdjwzx233.cn/rss.xml",
       "site_url": "https://jdjwzx233.cn",
       "description": "主要写生活、编程、技术、日常。",
       "category": "Engineering & Technology",
@@ -3064,8 +3065,8 @@
       "sources": [
         "chinese-independent-blogs"
       ],
-      "validated_at": "2026-08-12",
-      "latest_item_at": "2026-07-18T07:11:21.744000Z"
+      "validated_at": "2026-12-02",
+      "latest_item_at": "2026-10-26T15:54:57Z"
     },
     {
       "id": "25cfbc8e8cd0",
@@ -3961,7 +3962,7 @@
     {
       "id": "683d422bac01",
       "title": "OneCoder",
-      "feed_url": "https://www.coderli.com/feed.xml",
+      "feed_url": "https://www.coderli.com/rss.xml",
       "site_url": "https://www.coderli.com/",
       "description": "主要写编程、教程、技术、随笔。",
       "category": "Engineering & Technology",
@@ -3976,8 +3977,8 @@
       "sources": [
         "chinese-independent-blogs"
       ],
-      "validated_at": "2026-08-12",
-      "latest_item_at": "2026-08-08T00:00:00Z"
+      "validated_at": "2026-12-02",
+      "latest_item_at": "2026-12-02T00:00:00Z"
     },
     {
       "id": "08565a3afc93",
@@ -4067,7 +4068,7 @@
     {
       "id": "79d031f1b41a",
       "title": "Panda Home",
-      "feed_url": "https://old-panda.com/feed/",
+      "feed_url": "https://old-panda.com/atom.xml",
       "site_url": "https://old-panda.com/",
       "description": "主要写编程、生活。",
       "category": "Engineering & Technology",
@@ -4082,7 +4083,7 @@
       "sources": [
         "chinese-independent-blogs"
       ],
-      "validated_at": "2026-08-12",
+      "validated_at": "2026-12-02",
       "latest_item_at": "2026-07-25T06:06:54Z"
     },
     {
@@ -5838,7 +5839,7 @@
     {
       "id": "b2354d914084",
       "title": "Yi's Blog",
-      "feed_url": "https://ycao.top/feed.xml",
+      "feed_url": "https://ycao.net/atom.xml",
       "site_url": "https://ycao.net/",
       "description": "主要写编程、学习、生活。",
       "category": "Engineering & Technology",
@@ -5853,8 +5854,8 @@
       "sources": [
         "chinese-independent-blogs"
       ],
-      "validated_at": "2026-08-12",
-      "latest_item_at": "2026-08-03T00:00:00Z"
+      "validated_at": "2026-12-02",
+      "latest_item_at": "2026-11-17T00:00:00Z"
     },
     {
       "id": "f75293e15e78",
@@ -8434,7 +8435,7 @@
     {
       "id": "2161db4e789c",
       "title": "謝懿Shine",
-      "feed_url": "https://xieyi.org/rss.xml",
+      "feed_url": "https://www.futseyi.com/rss.xml",
       "site_url": "https://www.futseyi.com/",
       "description": "主要写技术开源、大模型、AI、生活。",
       "category": "Engineering & Technology",
@@ -8450,8 +8451,8 @@
       "sources": [
         "chinese-independent-blogs"
       ],
-      "validated_at": "2026-08-12",
-      "latest_item_at": "2026-05-22T00:00:00Z"
+      "validated_at": "2026-12-02",
+      "latest_item_at": "2026-11-02T00:00:00Z"
     },
     {
       "id": "0350e654b916",
@@ -9837,7 +9838,7 @@
     {
       "id": "46ce1f91a341",
       "title": "David Blog",
-      "feed_url": "https://blog.blahaj.uk/feed",
+      "feed_url": "https://blog.blahaj.uk/rss.xml",
       "site_url": "https://blog.blahaj.uk/",
       "description": "主要写生活、随笔、影评、作品集。",
       "category": "Personal Blogs",
@@ -9851,8 +9852,8 @@
       "sources": [
         "chinese-independent-blogs"
       ],
-      "validated_at": "2026-08-12",
-      "latest_item_at": "2026-05-27T00:00:00Z"
+      "validated_at": "2026-12-02",
+      "latest_item_at": "2026-09-18T00:00:00Z"
     },
     {
       "id": "ab8c1b3aaee3",
@@ -10774,7 +10775,7 @@
     {
       "id": "3dce19215c9c",
       "title": "林林杂语",
-      "feed_url": "https://www.xiaozonglin.cn/feed/",
+      "feed_url": "https://www.xiaozonglin.cn/blog/rss.xml",
       "site_url": "https://www.xiaozonglin.cn/",
       "description": "主要写生活、随笔。",
       "category": "Personal Blogs",
@@ -10788,8 +10789,8 @@
       "sources": [
         "chinese-independent-blogs"
       ],
-      "validated_at": "2026-08-12",
-      "latest_item_at": "2026-06-15T08:44:41Z"
+      "validated_at": "2026-12-02",
+      "latest_item_at": "2026-11-09T00:00:00Z"
     },
     {
       "id": "ad4ce1c29983",
@@ -11355,7 +11356,7 @@
     {
       "id": "d85bdacd03f2",
       "title": "TIANYU2FM — 对谈未知领域",
-      "feed_url": "https://rsshub.xiaowuaiblog.com/xiaoyuzhou/podcast/5f22729f9504bbdb77253e46",
+      "feed_url": "https://feeds.fireside.fm/tianyu2/rss",
       "site_url": "https://www.xiaoyuzhoufm.com/podcast/5f22729f9504bbdb77253e46",
       "category": "Podcasts",
       "kind": "podcast",
@@ -11368,8 +11369,8 @@
       "sources": [
         "bestblogs"
       ],
-      "validated_at": "2026-08-12",
-      "latest_item_at": "2026-08-03T23:00:00Z",
+      "validated_at": "2026-12-02",
+      "latest_item_at": "2026-11-24T23:30:00Z",
       "description": "播客节目"
     },
     {

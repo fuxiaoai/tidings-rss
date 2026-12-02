@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.4.1 — 2026-12-02
+
+- Replaced 14 subscription URLs with working addresses for the same publishers and subjects. The changes cover independent blogs, the TIANYU2FM podcast, and three arXiv categories.
+- Verified every replacement through three Tidings parser rounds with dated items. See the [URL refresh record](reports/feed-url-refresh-2026-12-02.json).
+- Updated the English and Simplified Chinese catalog check date and regenerated all 16 OPML bundles and their SHA-256 checksums.
+
 ## v1.4.0 — 2026-08-13
 
 - Added `tidings-top200.opml` as the recommended first import, with all 14 primary categories represented.
