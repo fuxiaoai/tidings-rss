@@ -1,6 +1,8 @@
 # Catalog summary
 
-Generated and validated on **2026-08-13** with **Tidings parseFeedUrl**.
+Originally curated and validated on **2026-08-13** with **Tidings parseFeedUrl**.
+
+Subscription URLs last updated on **2026-12-02**.
 
 ## Bundles
 

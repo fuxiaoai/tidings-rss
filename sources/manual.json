@@ -49,7 +49,7 @@
   },
   {
     "title_hint": "arXiv Artificial Intelligence",
-    "feed_url": "https://export.arxiv.org/rss/cs.AI",
+    "feed_url": "https://rss.arxiv.org/rss/cs.AI",
     "site_url_hint": "https://arxiv.org/list/cs.AI/recent",
     "category_hint": "Academic Papers AI",
     "kind": "article",
@@ -57,7 +57,7 @@
   },
   {
     "title_hint": "arXiv Computation and Language",
-    "feed_url": "https://export.arxiv.org/rss/cs.CL",
+    "feed_url": "https://rss.arxiv.org/rss/cs.CL",
     "site_url_hint": "https://arxiv.org/list/cs.CL/recent",
     "category_hint": "Academic Papers AI",
     "kind": "article",
@@ -65,7 +65,7 @@
   },
   {
     "title_hint": "arXiv Machine Learning",
-    "feed_url": "https://export.arxiv.org/rss/cs.LG",
+    "feed_url": "https://rss.arxiv.org/rss/cs.LG",
     "site_url_hint": "https://arxiv.org/list/cs.LG/recent",
     "category_hint": "Academic Papers AI",
     "kind": "article",
@@ -73,7 +73,7 @@
   },
   {
     "title_hint": "arXiv Computer Vision",
-    "feed_url": "https://export.arxiv.org/rss/cs.CV",
+    "feed_url": "https://rss.arxiv.org/rss/cs.CV",
     "site_url_hint": "https://arxiv.org/list/cs.CV/recent",
     "category_hint": "Academic Papers AI",
     "kind": "article",

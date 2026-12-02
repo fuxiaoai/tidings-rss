@@ -3,7 +3,7 @@
   <h1>Tidings RSS</h1>
   <p><strong>RSS 是一种主动订阅内容的方式，让你在一个阅读器里看自己关注的资讯、博客、公众号和 YouTube 更新、听播客，没有平台插入的信息流广告；在信息茧房时代，它把选择优质信息源、接触不同观点的主动权交回你手里。</strong></p>
   <p><strong>把真正值得长期订阅的内容，整理成可以直接导入阅读器的 RSS 合集。</strong></p>
-  <p>先从精选 200 开始；需要更多选择时，再按主题下载或浏览 718 个全量源。目录最近检查：2026-11-03。</p>
+  <p>先从精选 200 开始；需要更多选择时，再按主题下载或浏览 718 个全量源。目录最近检查：2026-12-02。</p>
   <p>
     <a href="README.md">English</a> ·
     <a href="#直接下载">下载 OPML</a> ·
@@ -129,9 +129,9 @@ AI 能力由你选择的独立 Provider 提供，可能需要自己的账号、A
 | [Apple Machine Learning Research](https://machinelearning.apple.com) | 人工智能内容 | 人工智能 | [RSS](https://machinelearning.apple.com/rss.xml) | AI、全集、大厂技术号、工程、科研、精选 200 |
 | [Artificial Intelligence](https://aws.amazon.com/blogs/machine-learning/) | 人工智能内容 | 人工智能 | [RSS](https://aws.amazon.com/blogs/amazon-ai/feed/) | AI、全集、大厂技术号、工程、精选 200 |
 | [cs.AI updates on arXiv.org](http://rss.arxiv.org/rss/cs.AI) | 人工智能内容 | 人工智能 | [RSS](https://rss.arxiv.org/rss/cs.AI) | AI、全集、工程、科研 |
-| [cs.CL updates on arXiv.org](http://rss.arxiv.org/rss/cs.CL) | 人工智能内容 | 人工智能 | [RSS](https://export.arxiv.org/rss/cs.CL) | AI、全集、工程、科研、精选 200 |
-| [cs.CV updates on arXiv.org](http://rss.arxiv.org/rss/cs.CV) | 人工智能内容 | 人工智能 | [RSS](https://export.arxiv.org/rss/cs.CV) | AI、全集、中文、工程、科研 |
-| [cs.LG updates on arXiv.org](http://rss.arxiv.org/rss/cs.LG) | 人工智能内容 | 人工智能 | [RSS](https://export.arxiv.org/rss/cs.LG) | AI、全集、中文、工程、科研 |
+| [cs.CL updates on arXiv.org](https://arxiv.org/list/cs.CL/recent) | 人工智能内容 | 人工智能 | [RSS](https://rss.arxiv.org/rss/cs.CL) | AI、全集、工程、科研、精选 200 |
+| [cs.CV updates on arXiv.org](https://arxiv.org/list/cs.CV/recent) | 人工智能内容 | 人工智能 | [RSS](https://rss.arxiv.org/rss/cs.CV) | AI、全集、中文、工程、科研 |
+| [cs.LG updates on arXiv.org](https://arxiv.org/list/cs.LG/recent) | 人工智能内容 | 人工智能 | [RSS](https://rss.arxiv.org/rss/cs.LG) | AI、全集、中文、工程、科研 |
 | [DeepSeek](https://wechat2rss.bestblogs.dev/feed/1709da4f538d4ce4fb6d7a8ba1a5a1c297919601.xml) | 人工智能内容 | 人工智能 | [RSS](https://wechat2rss.bestblogs.dev/feed/1709da4f538d4ce4fb6d7a8ba1a5a1c297919601.xml) | AI、全集、中文、大厂技术号、工程、精选 200、微信公众号 |
 | [Google DeepMind News](https://deepmind.google/blog/) | 人工智能内容 | 人工智能 | [RSS](https://deepmind.com/blog/feed/basic/) | AI、全集、大厂技术号、工程、精选 200 |
 | [Hacker News - Newest: "AI"](https://news.ycombinator.com/newest) | 人工智能内容 | 人工智能 | [RSS](https://hnrss.org/newest?q=AI) | AI、全集、工程 |
@@ -191,7 +191,7 @@ AI 能力由你选择的独立 Provider 提供，可能需要自己的账号、A
 | [Bboysoul's Blog](https://www.bboy.app/) | 主要写k8s 运维。 | 工程与技术 | [RSS](https://www.bboy.app/atom.xml) | 全集、中文独立博客、中文、工程、精选 200 |
 | [Bensz](https://blognas.hwb0307.com/) | 主要写Docker、Linux、生物医学。 | 工程与技术 | [RSS](https://blognas.hwb0307.com/feed/) | 全集、中文独立博客、中文、工程 |
 | [Blog \| Phodal - A Growth Engineer](http://www.phodal.com/blog/) | 主要写编程。 | 工程与技术 | [RSS](https://www.phodal.com/blog/feeds/rss/) | 全集、中文独立博客、中文、工程 |
-| [Blog — Philo Li](https://philoli.com/) | 主要写编程、随笔。 | 工程与技术 | [RSS](http://lulalap.com/atom.xml) | 全集、中文独立博客、中文、工程 |
+| [Blog — Philo Li](https://philoli.com/) | 主要写编程、随笔。 | 工程与技术 | [RSS](https://philoli.com/rss.xml) | 全集、中文独立博客、中文、工程 |
 | [Canva - Engineering Blog](https://www.canva.dev/blog/engineering/) | 工程与技术内容 | 工程与技术 | [RSS](https://www.canva.dev/blog/engineering/feed.xml) | 全集、大厂技术号、工程、精选 200 |
 | [CatCoding](http://catcoding.me/atom.xml) | 主要写编程、技术、写作、阅读。 | 工程与技术 | [RSS](https://catcoding.me/atom.xml) | 全集、中文独立博客、中文、工程 |
 | [CHEGVA](https://chegva.com) | 主要写编程、运维、随笔、国学。 | 工程与技术 | [RSS](https://chegva.com/feed/) | 全集、中文独立博客、中文、工程 |
@@ -223,7 +223,7 @@ AI 能力由你选择的独立 Provider 提供，可能需要自己的账号、A
 | [for_the_zero的个人博客](https://ftz.is-a.dev) | 主要写编程、前端、软件开发、思考。 | 工程与技术 | [RSS](https://ftz.is-a.dev/rss.xml) | AI、全集、中文独立博客、中文、工程 |
 | [forecho's Blog](https://blog.forecho.com/) | 主要写编程、美股投资、读书、随想。 | 工程与技术 | [RSS](https://blog.forecho.com/atom.xml) | 全集、中文独立博客、中文、工程 |
 | [freeCodeCamp Programming Tutorials: Python, JavaScript, Git & More](https://www.freecodecamp.org/news/) | 工程与技术内容 | 工程与技术 | [RSS](https://www.freecodecamp.org/news/rss/) | 全集、工程、精选 200 |
-| [Frytea](https://frytea.com/) | 主要写编程、思考、高效。 | 工程与技术 | [RSS](https://www.frytea.com/index.xml) | 全集、中文独立博客、中文、工程 |
+| [Frytea](https://blog.frytea.com/) | 主要写编程、思考、高效。 | 工程与技术 | [RSS](https://blog.frytea.com/feed) | 全集、中文独立博客、中文、工程 |
 | [GamerNoTitle](https://bili33.top) | 主要写编程、学习、技术、杂谈。 | 工程与技术 | [RSS](https://bili33.top/atom.xml) | 全集、中文独立博客、中文、工程 |
 | [GISerlab · 地理空间](https://blog.giserlab.cn) | 主要写GIS、技术、地信、地图。 | 工程与技术 | [RSS](https://blog.giserlab.cn/feed.xml) | 全集、中文独立博客、中文、工程 |
 | [Good Good Good](https://www.goodgoodgood.co) | 工程与技术内容 | 工程与技术 | [RSS](https://www.goodgoodgood.co/articles/rss.xml) | 全集、工程 |
@@ -231,7 +231,7 @@ AI 能力由你选择的独立 Provider 提供，可能需要自己的账号、A
 | [HCLonely Blog](https://blog.hclonely.com/atom.xml) | 主要写前端、二次元、随笔。 | 工程与技术 | [RSS](https://blog.hclonely.com/atom.xml) | 全集、中文独立博客、中文、工程 |
 | [Henry Z's blog](https://changchen.me/) | 主要写技术、Python、SRE、生活。 | 工程与技术 | [RSS](https://changchen.me/atom.xml) | 全集、中文独立博客、中文、工程 |
 | [hsfzxjy 的博客](https://i.hsfzxjy.site/) | 主要写编程、开源、随想、生活。 | 工程与技术 | [RSS](https://i.hsfzxjy.site/rss.xml) | 全集、中文独立博客、中文、工程 |
-| [https://blog.fivest.one/feed](https://blog.fivest.one) | 主要写生活、吐槽、文艺、社会。 | 工程与技术 | [RSS](http://blog.fivest.one/feed) | 全集、中文独立博客、中文、工程 |
+| [https://blog.fivest.one/feed](https://blog.fivest.one) | 主要写生活、吐槽、文艺、社会。 | 工程与技术 | [RSS](https://blog.fivest.one/feed) | 全集、中文独立博客、中文、工程 |
 | [I'm OWenT](https://owent.net/) | 主要写编程、后端、技术、思考。 | 工程与技术 | [RSS](https://owent.net/index.xml) | 全集、中文独立博客、中文、工程 |
 | [icodex \| 前端技术博客 \| 专注 React、TypeScript、AI 与性能优化 Blog](https://icodex.me/) | 主要写编程、前端、互联网、技术。 | 工程与技术 | [RSS](https://icodex.me/atom.xml) | 全集、中文独立博客、中文、工程、精选 200 |
 | [idealclover](https://idealclover.top/) | 主要写编程、随笔、思考、生活。 | 工程与技术 | [RSS](https://idealclover.top/feed) | 全集、中文独立博客、中文、工程 |
@@ -243,7 +243,7 @@ AI 能力由你选择的独立 Provider 提供，可能需要自己的账号、A
 | [iTimothy](https://xiaozhou.net/atom.xml) | 主要写编程。 | 工程与技术 | [RSS](https://xiaozhou.net/atom.xml) | 全集、中文独立博客、中文、工程 |
 | [Jack Pu's Blog (蒲小花的博客－ポーのブログ)](https://www.jackpu.com/) | 主要写前端、生活。 | 工程与技术 | [RSS](https://www.jackpu.com/rss/) | 全集、中文独立博客、中文、工程 |
 | [Jacky Wong](https://jw1.ai/atom.xml) | 主要写前端、生活、技术、音乐。 | 工程与技术 | [RSS](https://jw1.dev/atom.xml) | 全集、中文独立博客、中文、工程 |
-| [jdjwzx233的博客](https://jdjwzx233.cn) | 主要写生活、编程、技术、日常。 | 工程与技术 | [RSS](https://www.jdjwzx233.cn/atom.xml) | 全集、中文独立博客、中文、工程 |
+| [jdjwzx233的博客](https://jdjwzx233.cn) | 主要写生活、编程、技术、日常。 | 工程与技术 | [RSS](https://jdjwzx233.cn/rss.xml) | 全集、中文独立博客、中文、工程 |
 | [Jimmy Song – Jimmy Song's Blog](https://jimmysong.io/) | 主要写编程。 | 工程与技术 | [RSS](https://jimmysong.io/index.xml) | 全集、中文独立博客、中文、工程 |
 | [Josherich’s Blog](https://josherich.me/) | 主要写编程、随笔。 | 工程与技术 | [RSS](https://www.josherich.me/feed.xml) | 全集、中文独立博客、中文、工程 |
 | [keggin's blog](https://keggin.tech) | 主要写编程、Linux、数模、逆向。 | 工程与技术 | [RSS](https://keggin.tech/rss.xml) | 全集、中文独立博客、中文、工程 |
@@ -284,12 +284,12 @@ AI 能力由你选择的独立 Provider 提供，可能需要自己的账号、A
 | [NYT > Climate and Environment](https://www.nytimes.com/section/climate) | 工程与技术内容 | 工程与技术 | [RSS](https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml) | 全集、工程 |
 | [obaby 𝐢‍𝐧⃝ void](https://zhongxiaojie.cn/) | 主要写生活、编程、硬件、人工智能。 | 工程与技术 | [RSS](https://h4ck.org.cn/feed/) | AI、全集、中文独立博客、中文、工程、精选 200 |
 | [oldj's blog](https://oldj.net) | 主要写编程、写作、以及涂鸦。 | 工程与技术 | [RSS](https://oldj.net/feed) | 全集、中文独立博客、中文、工程 |
-| [OneCoder](https://www.coderli.com/) | 主要写编程、教程、技术、随笔。 | 工程与技术 | [RSS](https://www.coderli.com/feed.xml) | 全集、中文独立博客、中文、工程 |
+| [OneCoder](https://www.coderli.com/) | 主要写编程、教程、技术、随笔。 | 工程与技术 | [RSS](https://www.coderli.com/rss.xml) | 全集、中文独立博客、中文、工程 |
 | [OneV's Den](https://onevcat.com) | 主要写编程、iOS。 | 工程与技术 | [RSS](https://onevcat.com/feed.xml) | 全集、中文独立博客、中文、工程、精选 200 |
 | [OnionTalk](https://hateonion.me/) | 主要写编程、前端、随笔。 | 工程与技术 | [RSS](https://hateonion.me/index.xml) | 全集、中文独立博客、中文、工程 |
 | [Oragekk&apos;s Blog](https://oragekk.me/) | 主要写编程、思考、学习笔记、生活杂想。 | 工程与技术 | [RSS](https://oragekk.me/rss.xml) | 全集、中文独立博客、中文、工程 |
 | [Origin](https://blog.singee.me/atom.xml) | 主要写编程、Python、随笔。 | 工程与技术 | [RSS](https://blog.singee.me/atom.xml) | 全集、中文独立博客、中文、工程 |
-| [Panda Home](https://old-panda.com/) | 主要写编程、生活。 | 工程与技术 | [RSS](https://old-panda.com/feed/) | 全集、中文独立博客、中文、工程 |
+| [Panda Home](https://old-panda.com/) | 主要写编程、生活。 | 工程与技术 | [RSS](https://old-panda.com/atom.xml) | 全集、中文独立博客、中文、工程 |
 | [Peng's Blog](https://pengs.top/atom.xml) | 主要写编程、技术、linux、生活。 | 工程与技术 | [RSS](https://pengs.top/atom.xml) | 全集、中文独立博客、中文、工程 |
 | [piglei](https://www.piglei.com/) | 主要写编程。 | 工程与技术 | [RSS](https://www.piglei.com/feeds/latest/) | 全集、中文独立博客、中文、工程 |
 | [Prakati India](https://prakati.in/) | 工程与技术内容 | 工程与技术 | [RSS](https://www.prakati.in/feed/) | 全集、工程 |
@@ -371,7 +371,7 @@ AI 能力由你选择的独立 Provider 提供，可能需要自己的账号、A
 | [YangXuan's Blog](https://yangxuan.ai) | 主要写AI、投资、量化。 | 工程与技术 | [RSS](https://yangxuan.ai/feed/) | AI、全集、中文独立博客、中文、工程 |
 | [yCENzh's Blog](https://fuwari.oh1.top/) | 主要写技术、随笔、笔记、乱七八糟。 | 工程与技术 | [RSS](https://fuwari.oh1.top/rss.xml) | 全集、中文独立博客、中文、工程 |
 | [YeungYeah's Context](https://scottyeung.top/) | 主要写编程、算法、随笔、玄学。 | 工程与技术 | [RSS](http://scottyeung.top/atom.xml) | 全集、中文独立博客、中文、工程 |
-| [Yi's Blog](https://ycao.net/) | 主要写编程、学习、生活。 | 工程与技术 | [RSS](https://ycao.top/feed.xml) | 全集、中文独立博客、中文、工程 |
+| [Yi's Blog](https://ycao.net/) | 主要写编程、学习、生活。 | 工程与技术 | [RSS](https://ycao.net/atom.xml) | 全集、中文独立博客、中文、工程 |
 | [Yiran's Blog](https://zdyxry.github.io/) | 主要写编程、Linux。 | 工程与技术 | [RSS](https://zdyxry.github.io/atom.xml) | 全集、中文独立博客、中文、工程、精选 200 |
 | [YOLO Blog](https://www.yolo.blue/blog) | 主要写编程、随笔、游戏、生活。 | 工程与技术 | [RSS](https://www.yolo.blue/blog/rss.xml) | 全集、中文独立博客、中文、工程 |
 | [ypingcn](https://blog.ypingcn.com/) | 主要写技术、生活、分享、火狐。 | 工程与技术 | [RSS](https://blog.ypingcn.com/feed.xml) | 全集、中文独立博客、中文、工程 |
@@ -491,7 +491,7 @@ AI 能力由你选择的独立 Provider 提供，可能需要自己的账号、A
 | [蒙需](https://jiangcl.com) | 主要写法律、生活、编程、工程。 | 工程与技术 | [RSS](https://jiangcl.com/feed) | 全集、中文独立博客、中文、工程 |
 | [虹墨空间站](https://www.imaegoo.com/) | 主要写编程、前端、Serverless。 | 工程与技术 | [RSS](https://www.imaegoo.com/atom.xml) | 全集、中文独立博客、中文、工程、精选 200 |
 | [蚊子的前端博客](https://www.xiabingbao.com) | 主要写编程、前端。 | 工程与技术 | [RSS](https://www.xiabingbao.com/atom.xml) | 全集、中文独立博客、中文、工程 |
-| [謝懿Shine](https://www.futseyi.com/) | 主要写技术开源、大模型、AI、生活。 | 工程与技术 | [RSS](https://xieyi.org/rss.xml) | AI、全集、中文独立博客、中文、工程 |
+| [謝懿Shine](https://www.futseyi.com/) | 主要写技术开源、大模型、AI、生活。 | 工程与技术 | [RSS](https://www.futseyi.com/rss.xml) | AI、全集、中文独立博客、中文、工程 |
 | [豌豆花下猫](https://pythoncat.top/) | 主要写编程、Python、翻译、随笔。 | 工程与技术 | [RSS](https://pythoncat.top/rss.xml) | 全集、中文独立博客、中文、工程、精选 200 |
 | [路由器评测](https://wechat2rss.xlab.app/feed/2fa034e4b97f23d870d5b8e749e805d508761a41.xml) | 公众号，主要关注网络设备与家庭网络。 | 工程与技术 | [RSS](https://wechat2rss.xlab.app/feed/2fa034e4b97f23d870d5b8e749e805d508761a41.xml) | 全集、中文、工程、微信公众号 |
 | [轶哥博客](https://www.wyr.me) | 主要写编程、全栈、随笔。 | 工程与技术 | [RSS](https://www.wyr.me/rss.xml) | 全集、中文独立博客、中文、工程 |
@@ -665,7 +665,7 @@ AI 能力由你选择的独立 Provider 提供，可能需要自己的账号、A
 | [by Upsangel](https://upsangel.com/) | 主要写网路硬件、NAS、单板电脑、记录。 | 个人博客 | [RSS](https://upsangel.com/feed/) | 全集、中文独立博客、中文 |
 | [Conge](https://conge.livingwithfcs.org/) | 主要写生活、跑步、阅读。 | 个人博客 | [RSS](https://conge.github.io/feed.xml) | 全集、中文独立博客、中文 |
 | [Cosmos的博客](https://cosmo-polite.com) | 主要写北美生活、思维碎片。 | 个人博客 | [RSS](https://cosmo-polite.com/feed/) | 全集、中文独立博客、中文 |
-| [David Blog](https://blog.blahaj.uk/) | 主要写生活、随笔、影评、作品集。 | 个人博客 | [RSS](https://blog.blahaj.uk/feed) | 全集、中文独立博客、中文 |
+| [David Blog](https://blog.blahaj.uk/) | 主要写生活、随笔、影评、作品集。 | 个人博客 | [RSS](https://blog.blahaj.uk/rss.xml) | 全集、中文独立博客、中文 |
 | [Deep Router](https://deeprouter.org/) | 主要写路由器、家庭网络、工具、OpenWRT。 | 个人博客 | [RSS](https://deeprouter.org/rss/feed.xml) | 全集、中文独立博客、中文 |
 | [Dejavu's Blog](https://blog.dejavu.moe/) | 主要写折腾、学习、生活、日志。 | 个人博客 | [RSS](https://blog.dejavu.moe/index.xml) | 全集、中文独立博客、中文 |
 | [Dort 的博客](https://blog.dort.me/) | 主要写随笔、生活、记录。 | 个人博客 | [RSS](https://blog.dort.me/rss.xml) | 全集、中文独立博客、中文、精选 200 |
@@ -711,7 +711,7 @@ AI 能力由你选择的独立 Provider 提供，可能需要自己的账号、A
 | [懋和道人](https://blog.dao.js.cn) | 主要写李至臣、李懋和、南通道士、风水。 | 个人博客 | [RSS](https://blog.dao.js.cn/atom.xml) | 全集、中文独立博客、中文 |
 | [明天的乌云](https://blog.xlab.app/atom.xml) | 主要写安全、思考。 | 个人博客 | [RSS](https://blog.xlab.app/atom.xml) | 全集、中文独立博客、中文 |
 | [木鸟杂记](https://www.qtmuniao.com) | 主要写分布式系统、存储、boltdb、源码阅读。 | 个人博客 | [RSS](https://www.qtmuniao.com/atom.xml) | 全集、中文独立博客、中文 |
-| [林林杂语](https://www.xiaozonglin.cn/) | 主要写生活、随笔。 | 个人博客 | [RSS](https://www.xiaozonglin.cn/feed/) | 全集、中文独立博客、中文 |
+| [林林杂语](https://www.xiaozonglin.cn/) | 主要写生活、随笔。 | 个人博客 | [RSS](https://www.xiaozonglin.cn/blog/rss.xml) | 全集、中文独立博客、中文 |
 | [柴郡猫](https://www.cheshirex.com) | 主要写生活、分享、记录。 | 个人博客 | [RSS](https://www.cheshirex.com/feed) | 全集、中文独立博客、中文 |
 | [梅之夏](https://blog.mcenahle.page/) | 主要写随笔、记录、成长、学习。 | 个人博客 | [RSS](https://blog.mcenahle.page/feed.xml) | 全集、中文独立博客、中文、精选 200 |
 | [涵哲子居](https://iluc.cn/) | 主要写日常、随笔、乱七八糟。 | 个人博客 | [RSS](https://iluc.cn/rss.xml) | 全集、中文独立博客、中文、精选 200 |
@@ -888,7 +888,7 @@ AI 能力由你选择的独立 Provider 提供，可能需要自己的账号、A
 | [The Startup Junkies Podcast](https://www.startupjunkie.org/podcast) | 播客节目 | 播客 | [RSS](https://startupjunkie.libsyn.com/rss) | 全集、播客 |
 | [The Vergecast](https://www.theverge.com/the-vergecast) | 播客节目 | 播客 | [RSS](https://feeds.megaphone.fm/vergecast) | 全集、播客 |
 | [Throughline](https://www.npr.org/podcasts/510333/throughline) | 播客节目 | 播客 | [RSS](https://feeds.npr.org/510333/podcast.xml) | 全集、播客 |
-| [TIANYU2FM — 对谈未知领域](https://www.xiaoyuzhoufm.com/podcast/5f22729f9504bbdb77253e46) | 播客节目 | 播客 | [RSS](https://rsshub.xiaowuaiblog.com/xiaoyuzhou/podcast/5f22729f9504bbdb77253e46) | 全集、中文、播客 |
+| [TIANYU2FM — 对谈未知领域](https://www.xiaoyuzhoufm.com/podcast/5f22729f9504bbdb77253e46) | 播客节目 | 播客 | [RSS](https://feeds.fireside.fm/tianyu2/rss) | 全集、中文、播客 |
 | [What's Next｜科技早知道](https://www.xiaoyuzhoufm.com/podcast/5e74b52c418a84a046ecaceb) | 播客节目 | 播客 | [RSS](https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/5e74b52c418a84a046ecaceb) | 全集、中文、播客、精选 200 |
 | [一席](https://www.xiaoyuzhoufm.com/podcast/5e285326418a84a04627343f) | 播客节目 | 播客 | [RSS](https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/5e285326418a84a04627343f) | 全集、中文、播客 |
 | [三五环](https://www.xiaoyuzhoufm.com/podcast/5e280fab418a84a0461faa3c) | 播客节目 | 播客 | [RSS](https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/5e280fab418a84a0461faa3c) | 全集、中文、播客 |

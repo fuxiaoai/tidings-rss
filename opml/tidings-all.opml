@@ -3,7 +3,7 @@
   <head>
     <title>Tidings Curated RSS — Complete Collection</title>
     <dateCreated>2026-08-13</dateCreated>
-    <dateModified>2026-08-13</dateModified>
+    <dateModified>2026-12-02</dateModified>
     <ownerName>Tidings RSS Community</ownerName>
     <docs>http://opml.org/spec2.opml</docs>
   </head>
@@ -16,9 +16,9 @@
       <outline text="Apple Machine Learning Research" title="Apple Machine Learning Research" type="rss" xmlUrl="https://machinelearning.apple.com/rss.xml" htmlUrl="https://machinelearning.apple.com" />
       <outline text="Artificial Intelligence" title="Artificial Intelligence" type="rss" xmlUrl="https://aws.amazon.com/blogs/amazon-ai/feed/" htmlUrl="https://aws.amazon.com/blogs/machine-learning/" />
       <outline text="cs.AI updates on arXiv.org" title="cs.AI updates on arXiv.org" type="rss" xmlUrl="https://rss.arxiv.org/rss/cs.AI" htmlUrl="http://rss.arxiv.org/rss/cs.AI" />
-      <outline text="cs.CL updates on arXiv.org" title="cs.CL updates on arXiv.org" type="rss" xmlUrl="https://export.arxiv.org/rss/cs.CL" htmlUrl="http://rss.arxiv.org/rss/cs.CL" />
-      <outline text="cs.CV updates on arXiv.org" title="cs.CV updates on arXiv.org" type="rss" xmlUrl="https://export.arxiv.org/rss/cs.CV" htmlUrl="http://rss.arxiv.org/rss/cs.CV" />
-      <outline text="cs.LG updates on arXiv.org" title="cs.LG updates on arXiv.org" type="rss" xmlUrl="https://export.arxiv.org/rss/cs.LG" htmlUrl="http://rss.arxiv.org/rss/cs.LG" />
+      <outline text="cs.CL updates on arXiv.org" title="cs.CL updates on arXiv.org" type="rss" xmlUrl="https://rss.arxiv.org/rss/cs.CL" htmlUrl="https://arxiv.org/list/cs.CL/recent" />
+      <outline text="cs.CV updates on arXiv.org" title="cs.CV updates on arXiv.org" type="rss" xmlUrl="https://rss.arxiv.org/rss/cs.CV" htmlUrl="https://arxiv.org/list/cs.CV/recent" />
+      <outline text="cs.LG updates on arXiv.org" title="cs.LG updates on arXiv.org" type="rss" xmlUrl="https://rss.arxiv.org/rss/cs.LG" htmlUrl="https://arxiv.org/list/cs.LG/recent" />
       <outline text="DeepSeek" title="DeepSeek" type="rss" xmlUrl="https://wechat2rss.bestblogs.dev/feed/1709da4f538d4ce4fb6d7a8ba1a5a1c297919601.xml" htmlUrl="https://wechat2rss.bestblogs.dev/feed/1709da4f538d4ce4fb6d7a8ba1a5a1c297919601.xml" />
       <outline text="Google DeepMind News" title="Google DeepMind News" type="rss" xmlUrl="https://deepmind.com/blog/feed/basic/" htmlUrl="https://deepmind.google/blog/" />
       <outline text="Hacker News - Newest: &quot;AI&quot;" title="Hacker News - Newest: &quot;AI&quot;" type="rss" xmlUrl="https://hnrss.org/newest?q=AI" htmlUrl="https://news.ycombinator.com/newest" />
@@ -72,7 +72,7 @@
       <outline text="Bboysoul's Blog" title="Bboysoul's Blog" type="rss" xmlUrl="https://www.bboy.app/atom.xml" htmlUrl="https://www.bboy.app/" />
       <outline text="Bensz" title="Bensz" type="rss" xmlUrl="https://blognas.hwb0307.com/feed/" htmlUrl="https://blognas.hwb0307.com/" />
       <outline text="Blog | Phodal - A Growth Engineer" title="Blog | Phodal - A Growth Engineer" type="rss" xmlUrl="https://www.phodal.com/blog/feeds/rss/" htmlUrl="http://www.phodal.com/blog/" />
-      <outline text="Blog — Philo Li" title="Blog — Philo Li" type="rss" xmlUrl="http://lulalap.com/atom.xml" htmlUrl="https://philoli.com/" />
+      <outline text="Blog — Philo Li" title="Blog — Philo Li" type="rss" xmlUrl="https://philoli.com/rss.xml" htmlUrl="https://philoli.com/" />
       <outline text="Canva - Engineering Blog" title="Canva - Engineering Blog" type="rss" xmlUrl="https://www.canva.dev/blog/engineering/feed.xml" htmlUrl="https://www.canva.dev/blog/engineering/" />
       <outline text="CatCoding" title="CatCoding" type="rss" xmlUrl="https://catcoding.me/atom.xml" htmlUrl="http://catcoding.me/atom.xml" />
       <outline text="CHEGVA" title="CHEGVA" type="rss" xmlUrl="https://chegva.com/feed/" htmlUrl="https://chegva.com" />
@@ -104,7 +104,7 @@
       <outline text="for_the_zero的个人博客" title="for_the_zero的个人博客" type="rss" xmlUrl="https://ftz.is-a.dev/rss.xml" htmlUrl="https://ftz.is-a.dev" />
       <outline text="forecho's Blog" title="forecho's Blog" type="rss" xmlUrl="https://blog.forecho.com/atom.xml" htmlUrl="https://blog.forecho.com/" />
       <outline text="freeCodeCamp Programming Tutorials: Python, JavaScript, Git &amp; More" title="freeCodeCamp Programming Tutorials: Python, JavaScript, Git &amp; More" type="rss" xmlUrl="https://www.freecodecamp.org/news/rss/" htmlUrl="https://www.freecodecamp.org/news/" />
-      <outline text="Frytea" title="Frytea" type="rss" xmlUrl="https://www.frytea.com/index.xml" htmlUrl="https://frytea.com/" />
+      <outline text="Frytea" title="Frytea" type="rss" xmlUrl="https://blog.frytea.com/feed" htmlUrl="https://blog.frytea.com/" />
       <outline text="GamerNoTitle" title="GamerNoTitle" type="rss" xmlUrl="https://bili33.top/atom.xml" htmlUrl="https://bili33.top" />
       <outline text="GISerlab · 地理空间" title="GISerlab · 地理空间" type="rss" xmlUrl="https://blog.giserlab.cn/feed.xml" htmlUrl="https://blog.giserlab.cn" />
       <outline text="Good Good Good" title="Good Good Good" type="rss" xmlUrl="https://www.goodgoodgood.co/articles/rss.xml" htmlUrl="https://www.goodgoodgood.co" />
@@ -112,7 +112,7 @@
       <outline text="HCLonely Blog" title="HCLonely Blog" type="rss" xmlUrl="https://blog.hclonely.com/atom.xml" htmlUrl="https://blog.hclonely.com/atom.xml" />
       <outline text="Henry Z's blog" title="Henry Z's blog" type="rss" xmlUrl="https://changchen.me/atom.xml" htmlUrl="https://changchen.me/" />
       <outline text="hsfzxjy 的博客" title="hsfzxjy 的博客" type="rss" xmlUrl="https://i.hsfzxjy.site/rss.xml" htmlUrl="https://i.hsfzxjy.site/" />
-      <outline text="https://blog.fivest.one/feed" title="https://blog.fivest.one/feed" type="rss" xmlUrl="http://blog.fivest.one/feed" htmlUrl="https://blog.fivest.one" />
+      <outline text="https://blog.fivest.one/feed" title="https://blog.fivest.one/feed" type="rss" xmlUrl="https://blog.fivest.one/feed" htmlUrl="https://blog.fivest.one" />
       <outline text="I'm OWenT" title="I'm OWenT" type="rss" xmlUrl="https://owent.net/index.xml" htmlUrl="https://owent.net/" />
       <outline text="icodex | 前端技术博客 | 专注 React、TypeScript、AI 与性能优化 Blog" title="icodex | 前端技术博客 | 专注 React、TypeScript、AI 与性能优化 Blog" type="rss" xmlUrl="https://icodex.me/atom.xml" htmlUrl="https://icodex.me/" />
       <outline text="idealclover" title="idealclover" type="rss" xmlUrl="https://idealclover.top/feed" htmlUrl="https://idealclover.top/" />
@@ -124,7 +124,7 @@
       <outline text="iTimothy" title="iTimothy" type="rss" xmlUrl="https://xiaozhou.net/atom.xml" htmlUrl="https://xiaozhou.net/atom.xml" />
       <outline text="Jack Pu's Blog (蒲小花的博客－ポーのブログ)" title="Jack Pu's Blog (蒲小花的博客－ポーのブログ)" type="rss" xmlUrl="https://www.jackpu.com/rss/" htmlUrl="https://www.jackpu.com/" />
       <outline text="Jacky Wong" title="Jacky Wong" type="rss" xmlUrl="https://jw1.dev/atom.xml" htmlUrl="https://jw1.ai/atom.xml" />
-      <outline text="jdjwzx233的博客" title="jdjwzx233的博客" type="rss" xmlUrl="https://www.jdjwzx233.cn/atom.xml" htmlUrl="https://jdjwzx233.cn" />
+      <outline text="jdjwzx233的博客" title="jdjwzx233的博客" type="rss" xmlUrl="https://jdjwzx233.cn/rss.xml" htmlUrl="https://jdjwzx233.cn" />
       <outline text="Jimmy Song – Jimmy Song's Blog" title="Jimmy Song – Jimmy Song's Blog" type="rss" xmlUrl="https://jimmysong.io/index.xml" htmlUrl="https://jimmysong.io/" />
       <outline text="Josherich’s Blog" title="Josherich’s Blog" type="rss" xmlUrl="https://www.josherich.me/feed.xml" htmlUrl="https://josherich.me/" />
       <outline text="keggin's blog" title="keggin's blog" type="rss" xmlUrl="https://keggin.tech/rss.xml" htmlUrl="https://keggin.tech" />
@@ -165,12 +165,12 @@
       <outline text="NYT &gt; Climate and Environment" title="NYT &gt; Climate and Environment" type="rss" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml" htmlUrl="https://www.nytimes.com/section/climate" />
       <outline text="obaby 𝐢‍𝐧⃝ void" title="obaby 𝐢‍𝐧⃝ void" type="rss" xmlUrl="https://h4ck.org.cn/feed/" htmlUrl="https://zhongxiaojie.cn/" />
       <outline text="oldj's blog" title="oldj's blog" type="rss" xmlUrl="https://oldj.net/feed" htmlUrl="https://oldj.net" />
-      <outline text="OneCoder" title="OneCoder" type="rss" xmlUrl="https://www.coderli.com/feed.xml" htmlUrl="https://www.coderli.com/" />
+      <outline text="OneCoder" title="OneCoder" type="rss" xmlUrl="https://www.coderli.com/rss.xml" htmlUrl="https://www.coderli.com/" />
       <outline text="OneV's Den" title="OneV's Den" type="rss" xmlUrl="https://onevcat.com/feed.xml" htmlUrl="https://onevcat.com" />
       <outline text="OnionTalk" title="OnionTalk" type="rss" xmlUrl="https://hateonion.me/index.xml" htmlUrl="https://hateonion.me/" />
       <outline text="Oragekk&amp;apos;s Blog" title="Oragekk&amp;apos;s Blog" type="rss" xmlUrl="https://oragekk.me/rss.xml" htmlUrl="https://oragekk.me/" />
       <outline text="Origin" title="Origin" type="rss" xmlUrl="https://blog.singee.me/atom.xml" htmlUrl="https://blog.singee.me/atom.xml" />
-      <outline text="Panda Home" title="Panda Home" type="rss" xmlUrl="https://old-panda.com/feed/" htmlUrl="https://old-panda.com/" />
+      <outline text="Panda Home" title="Panda Home" type="rss" xmlUrl="https://old-panda.com/atom.xml" htmlUrl="https://old-panda.com/" />
       <outline text="Peng's Blog" title="Peng's Blog" type="rss" xmlUrl="https://pengs.top/atom.xml" htmlUrl="https://pengs.top/atom.xml" />
       <outline text="piglei" title="piglei" type="rss" xmlUrl="https://www.piglei.com/feeds/latest/" htmlUrl="https://www.piglei.com/" />
       <outline text="Prakati India" title="Prakati India" type="rss" xmlUrl="https://www.prakati.in/feed/" htmlUrl="https://prakati.in/" />
@@ -252,7 +252,7 @@
       <outline text="YangXuan's Blog" title="YangXuan's Blog" type="rss" xmlUrl="https://yangxuan.ai/feed/" htmlUrl="https://yangxuan.ai" />
       <outline text="yCENzh's Blog" title="yCENzh's Blog" type="rss" xmlUrl="https://fuwari.oh1.top/rss.xml" htmlUrl="https://fuwari.oh1.top/" />
       <outline text="YeungYeah's Context" title="YeungYeah's Context" type="rss" xmlUrl="http://scottyeung.top/atom.xml" htmlUrl="https://scottyeung.top/" />
-      <outline text="Yi's Blog" title="Yi's Blog" type="rss" xmlUrl="https://ycao.top/feed.xml" htmlUrl="https://ycao.net/" />
+      <outline text="Yi's Blog" title="Yi's Blog" type="rss" xmlUrl="https://ycao.net/atom.xml" htmlUrl="https://ycao.net/" />
       <outline text="Yiran's Blog" title="Yiran's Blog" type="rss" xmlUrl="https://zdyxry.github.io/atom.xml" htmlUrl="https://zdyxry.github.io/" />
       <outline text="YOLO Blog" title="YOLO Blog" type="rss" xmlUrl="https://www.yolo.blue/blog/rss.xml" htmlUrl="https://www.yolo.blue/blog" />
       <outline text="ypingcn" title="ypingcn" type="rss" xmlUrl="https://blog.ypingcn.com/feed.xml" htmlUrl="https://blog.ypingcn.com/" />
@@ -372,7 +372,7 @@
       <outline text="蒙需" title="蒙需" type="rss" xmlUrl="https://jiangcl.com/feed" htmlUrl="https://jiangcl.com" />
       <outline text="虹墨空间站" title="虹墨空间站" type="rss" xmlUrl="https://www.imaegoo.com/atom.xml" htmlUrl="https://www.imaegoo.com/" />
       <outline text="蚊子的前端博客" title="蚊子的前端博客" type="rss" xmlUrl="https://www.xiabingbao.com/atom.xml" htmlUrl="https://www.xiabingbao.com" />
-      <outline text="謝懿Shine" title="謝懿Shine" type="rss" xmlUrl="https://xieyi.org/rss.xml" htmlUrl="https://www.futseyi.com/" />
+      <outline text="謝懿Shine" title="謝懿Shine" type="rss" xmlUrl="https://www.futseyi.com/rss.xml" htmlUrl="https://www.futseyi.com/" />
       <outline text="豌豆花下猫" title="豌豆花下猫" type="rss" xmlUrl="https://pythoncat.top/rss.xml" htmlUrl="https://pythoncat.top/" />
       <outline text="路由器评测" title="路由器评测" type="rss" xmlUrl="https://wechat2rss.xlab.app/feed/2fa034e4b97f23d870d5b8e749e805d508761a41.xml" htmlUrl="https://wechat2rss.xlab.app/feed/2fa034e4b97f23d870d5b8e749e805d508761a41.xml" />
       <outline text="轶哥博客" title="轶哥博客" type="rss" xmlUrl="https://www.wyr.me/rss.xml" htmlUrl="https://www.wyr.me" />
@@ -498,7 +498,7 @@
       <outline text="by Upsangel" title="by Upsangel" type="rss" xmlUrl="https://upsangel.com/feed/" htmlUrl="https://upsangel.com/" />
       <outline text="Conge" title="Conge" type="rss" xmlUrl="https://conge.github.io/feed.xml" htmlUrl="https://conge.livingwithfcs.org/" />
       <outline text="Cosmos的博客" title="Cosmos的博客" type="rss" xmlUrl="https://cosmo-polite.com/feed/" htmlUrl="https://cosmo-polite.com" />
-      <outline text="David Blog" title="David Blog" type="rss" xmlUrl="https://blog.blahaj.uk/feed" htmlUrl="https://blog.blahaj.uk/" />
+      <outline text="David Blog" title="David Blog" type="rss" xmlUrl="https://blog.blahaj.uk/rss.xml" htmlUrl="https://blog.blahaj.uk/" />
       <outline text="Deep Router" title="Deep Router" type="rss" xmlUrl="https://deeprouter.org/rss/feed.xml" htmlUrl="https://deeprouter.org/" />
       <outline text="Dejavu's Blog" title="Dejavu's Blog" type="rss" xmlUrl="https://blog.dejavu.moe/index.xml" htmlUrl="https://blog.dejavu.moe/" />
       <outline text="Dort 的博客" title="Dort 的博客" type="rss" xmlUrl="https://blog.dort.me/rss.xml" htmlUrl="https://blog.dort.me/" />
@@ -544,7 +544,7 @@
       <outline text="懋和道人" title="懋和道人" type="rss" xmlUrl="https://blog.dao.js.cn/atom.xml" htmlUrl="https://blog.dao.js.cn" />
       <outline text="明天的乌云" title="明天的乌云" type="rss" xmlUrl="https://blog.xlab.app/atom.xml" htmlUrl="https://blog.xlab.app/atom.xml" />
       <outline text="木鸟杂记" title="木鸟杂记" type="rss" xmlUrl="https://www.qtmuniao.com/atom.xml" htmlUrl="https://www.qtmuniao.com" />
-      <outline text="林林杂语" title="林林杂语" type="rss" xmlUrl="https://www.xiaozonglin.cn/feed/" htmlUrl="https://www.xiaozonglin.cn/" />
+      <outline text="林林杂语" title="林林杂语" type="rss" xmlUrl="https://www.xiaozonglin.cn/blog/rss.xml" htmlUrl="https://www.xiaozonglin.cn/" />
       <outline text="柴郡猫" title="柴郡猫" type="rss" xmlUrl="https://www.cheshirex.com/feed" htmlUrl="https://www.cheshirex.com" />
       <outline text="梅之夏" title="梅之夏" type="rss" xmlUrl="https://blog.mcenahle.page/feed.xml" htmlUrl="https://blog.mcenahle.page/" />
       <outline text="涵哲子居" title="涵哲子居" type="rss" xmlUrl="https://iluc.cn/rss.xml" htmlUrl="https://iluc.cn/" />
@@ -697,7 +697,7 @@
       <outline text="The Startup Junkies Podcast" title="The Startup Junkies Podcast" type="rss" xmlUrl="https://startupjunkie.libsyn.com/rss" htmlUrl="https://www.startupjunkie.org/podcast" />
       <outline text="The Vergecast" title="The Vergecast" type="rss" xmlUrl="https://feeds.megaphone.fm/vergecast" htmlUrl="https://www.theverge.com/the-vergecast" />
       <outline text="Throughline" title="Throughline" type="rss" xmlUrl="https://feeds.npr.org/510333/podcast.xml" htmlUrl="https://www.npr.org/podcasts/510333/throughline" />
-      <outline text="TIANYU2FM — 对谈未知领域" title="TIANYU2FM — 对谈未知领域" type="rss" xmlUrl="https://rsshub.xiaowuaiblog.com/xiaoyuzhou/podcast/5f22729f9504bbdb77253e46" htmlUrl="https://www.xiaoyuzhoufm.com/podcast/5f22729f9504bbdb77253e46" />
+      <outline text="TIANYU2FM — 对谈未知领域" title="TIANYU2FM — 对谈未知领域" type="rss" xmlUrl="https://feeds.fireside.fm/tianyu2/rss" htmlUrl="https://www.xiaoyuzhoufm.com/podcast/5f22729f9504bbdb77253e46" />
       <outline text="What's Next｜科技早知道" title="What's Next｜科技早知道" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/5e74b52c418a84a046ecaceb" htmlUrl="https://www.xiaoyuzhoufm.com/podcast/5e74b52c418a84a046ecaceb" />
       <outline text="一席" title="一席" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/5e285326418a84a04627343f" htmlUrl="https://www.xiaoyuzhoufm.com/podcast/5e285326418a84a04627343f" />
       <outline text="三五环" title="三五环" type="rss" xmlUrl="https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/5e280fab418a84a0461faa3c" htmlUrl="https://www.xiaoyuzhoufm.com/podcast/5e280fab418a84a0461faa3c" />

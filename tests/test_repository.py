@@ -2,12 +2,15 @@ import html
 import re
 import json
 import unittest
+from datetime import date
 from pathlib import Path
 
 from scripts.catalog import CATEGORIES, CATEGORY_EMOJI, PACKS, TOP200_FEEDS
 
 
 ROOT = Path(__file__).resolve().parents[1]
+URL_REFRESH = json.loads((ROOT / "reports/feed-url-refresh-2026-12-02.json").read_text(encoding="utf-8"))
+PREVIOUS_FEED_URLS = {row["id"]: row["old_url"] for row in URL_REFRESH["migrations"]}
 MARKDOWN_FILES = [
     ROOT / "README.md",
     ROOT / "README.zh-CN.md",
@@ -73,6 +76,27 @@ class RepositoryTests(unittest.TestCase):
             }
             self.assertEqual(found, expected)
 
+    def test_feed_url_refresh_matches_catalog_and_parser_evidence(self):
+        catalog = json.loads((ROOT / "data/feeds.json").read_text(encoding="utf-8"))
+        by_id = {feed["id"]: feed for feed in catalog["feeds"]}
+        published_urls = {feed["feed_url"] for feed in by_id.values()}
+        self.assertEqual(catalog["modified_at"], URL_REFRESH["checked_at"])
+        self.assertEqual(len(PREVIOUS_FEED_URLS), len(URL_REFRESH["migrations"]))
+        for migration in URL_REFRESH["migrations"]:
+            with self.subTest(feed=migration["title"]):
+                feed = by_id[migration["id"]]
+                self.assertEqual(feed["feed_url"], migration["new_url"])
+                self.assertEqual(feed["validated_at"], URL_REFRESH["checked_at"])
+                self.assertNotIn(migration["old_url"], published_urls)
+                self.assertEqual(len(migration["parser_rounds"]), 3)
+                for probe in migration["parser_rounds"]:
+                    self.assertGreater(probe["item_count"], 0)
+                    self.assertGreater(probe["dated_item_count"], 0)
+                    latest = date.fromisoformat(probe["latest_item_at"][:10])
+                    if "blogs" in feed["packs"]:
+                        self.assertGreaterEqual(probe["dated_item_count"], 2)
+                        self.assertLessEqual((date.fromisoformat(URL_REFRESH["checked_at"]) - latest).days, 180)
+
     def test_catalog_size_limits_and_complete_appendix(self):
         catalog = json.loads((ROOT / "data/feeds.json").read_text(encoding="utf-8"))
         self.assertLessEqual(len(catalog["feeds"]), 720)
@@ -108,7 +132,10 @@ class RepositoryTests(unittest.TestCase):
         decisions = [item for item in report["decisions"] if item["selected"]]
         self.assertEqual(len(selected), TOP200_FEEDS)
         self.assertEqual({feed["category"] for feed in selected}, set(CATEGORIES))
-        self.assertEqual({feed["feed_url"] for feed in selected}, {item["feed_url"] for item in decisions})
+        self.assertEqual(
+            {PREVIOUS_FEED_URLS.get(feed["id"], feed["feed_url"]) for feed in selected},
+            {item["feed_url"] for item in decisions},
+        )
         self.assertEqual(report["selected_count"], TOP200_FEEDS)
         self.assertEqual(report["validation"]["status"], "passed")
         summary = json.loads((ROOT / "reports/validation-summary.json").read_text(encoding="utf-8"))["top200_review"]
@@ -264,7 +291,7 @@ class RepositoryTests(unittest.TestCase):
         self.assertTrue(all(item["successful_rounds"] == 3 for item in selected))
         self.assertTrue(all(item["latest_item_age_days"] <= 180 for item in selected))
         self.assertEqual(
-            {feed["feed_url"] for feed in upstream_published},
+            {PREVIOUS_FEED_URLS.get(feed["id"], feed["feed_url"]) for feed in upstream_published},
             {item["feed_url"] for item in selected},
         )
 

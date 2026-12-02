@@ -26,12 +26,15 @@ WeChat feeds must respond quickly, expose recent articles, and parse through Tid
 
 The Top 200 is a strict subset of the complete catalog. Selection is reproducible through `tools/select_top200.py`: all primary categories must remain represented, publishers are deduplicated by default, and every selected feed must pass three current Tidings parser rounds with articles and real publication dates.
 
-Reproduce the current selection:
+Reproduce the original v1.4.0 selection using a copy of that release's catalog. This keeps the replay independent of later URL corrections.
 
 ```bash
+curation_tmp=$(mktemp -d)
+git show v1.4.0:data/feeds.json > "$curation_tmp/feeds.json"
 python tools/select_top200.py --date 2026-08-13 \
+  --catalog "$curation_tmp/feeds.json" \
   --candidate-snapshot reports/top200-candidates.json \
-  --output reports/top200-curation.json \
+  --output "$curation_tmp/top200-curation.json" \
   --validation reports/top200-validation-round-1.json \
   --validation reports/top200-validation-round-2.json \
   --validation reports/top200-validation-round-3.json \

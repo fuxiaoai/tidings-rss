@@ -1,0 +1,330 @@
+{
+  "checked_at": "2026-12-02",
+  "engine": "Tidings parseFeedUrl",
+  "engine_revision": "6655ac5",
+  "scope": "Same-source URL replacements only. All endpoints were checked from the current network.",
+  "migrations": [
+    {
+      "id": "0556400e581e",
+      "title": "cs.CL updates on arXiv.org",
+      "old_url": "https://export.arxiv.org/rss/cs.CL",
+      "new_url": "https://rss.arxiv.org/rss/cs.CL",
+      "parser_rounds": [
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-12-02T05:00:00.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-12-02T05:00:00.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-12-02T05:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f16b7d8a335b",
+      "title": "cs.CV updates on arXiv.org",
+      "old_url": "https://export.arxiv.org/rss/cs.CV",
+      "new_url": "https://rss.arxiv.org/rss/cs.CV",
+      "parser_rounds": [
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-12-02T05:00:00.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-12-02T05:00:00.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-12-02T05:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "6828bdd04b0a",
+      "title": "cs.LG updates on arXiv.org",
+      "old_url": "https://export.arxiv.org/rss/cs.LG",
+      "new_url": "https://rss.arxiv.org/rss/cs.LG",
+      "parser_rounds": [
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-12-02T05:00:00.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-12-02T05:00:00.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-12-02T05:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "0f0675d954f8",
+      "title": "Blog — Philo Li",
+      "old_url": "http://lulalap.com/atom.xml",
+      "new_url": "https://philoli.com/rss.xml",
+      "parser_rounds": [
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-10-12T12:00:00.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-10-12T12:00:00.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-10-12T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "60c0fbeaebef",
+      "title": "Frytea",
+      "old_url": "https://www.frytea.com/index.xml",
+      "new_url": "https://blog.frytea.com/feed",
+      "parser_rounds": [
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-11-14T02:34:23.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-11-14T02:34:23.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-11-14T02:34:23.000Z"
+        }
+      ]
+    },
+    {
+      "id": "3fc4bcf7d030",
+      "title": "https://blog.fivest.one/feed",
+      "old_url": "http://blog.fivest.one/feed",
+      "new_url": "https://blog.fivest.one/feed",
+      "parser_rounds": [
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-11-25T01:32:06.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-11-25T01:32:06.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-11-25T01:32:06.000Z"
+        }
+      ]
+    },
+    {
+      "id": "8913715f4def",
+      "title": "jdjwzx233的博客",
+      "old_url": "https://www.jdjwzx233.cn/atom.xml",
+      "new_url": "https://jdjwzx233.cn/rss.xml",
+      "parser_rounds": [
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-10-26T15:54:57.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-10-26T15:54:57.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-10-26T15:54:57.000Z"
+        }
+      ]
+    },
+    {
+      "id": "683d422bac01",
+      "title": "OneCoder",
+      "old_url": "https://www.coderli.com/feed.xml",
+      "new_url": "https://www.coderli.com/rss.xml",
+      "parser_rounds": [
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-12-02T00:00:00.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-12-02T00:00:00.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-12-02T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "79d031f1b41a",
+      "title": "Panda Home",
+      "old_url": "https://old-panda.com/feed/",
+      "new_url": "https://old-panda.com/atom.xml",
+      "parser_rounds": [
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-07-25T06:06:54.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-07-25T06:06:54.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-07-25T06:06:54.000Z"
+        }
+      ]
+    },
+    {
+      "id": "b2354d914084",
+      "title": "Yi's Blog",
+      "old_url": "https://ycao.top/feed.xml",
+      "new_url": "https://ycao.net/atom.xml",
+      "parser_rounds": [
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-11-17T00:00:00.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-11-17T00:00:00.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-11-17T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "2161db4e789c",
+      "title": "謝懿Shine",
+      "old_url": "https://xieyi.org/rss.xml",
+      "new_url": "https://www.futseyi.com/rss.xml",
+      "parser_rounds": [
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-11-02T00:00:00.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-11-02T00:00:00.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-11-02T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "46ce1f91a341",
+      "title": "David Blog",
+      "old_url": "https://blog.blahaj.uk/feed",
+      "new_url": "https://blog.blahaj.uk/rss.xml",
+      "parser_rounds": [
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-09-18T00:00:00.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-09-18T00:00:00.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-09-18T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "3dce19215c9c",
+      "title": "林林杂语",
+      "old_url": "https://www.xiaozonglin.cn/feed/",
+      "new_url": "https://www.xiaozonglin.cn/blog/rss.xml",
+      "parser_rounds": [
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-11-09T00:00:00.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-11-09T00:00:00.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-11-09T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "d85bdacd03f2",
+      "title": "TIANYU2FM — 对谈未知领域",
+      "old_url": "https://rsshub.xiaowuaiblog.com/xiaoyuzhou/podcast/5f22729f9504bbdb77253e46",
+      "new_url": "https://feeds.fireside.fm/tianyu2/rss",
+      "parser_rounds": [
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-11-24T23:30:00.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-11-24T23:30:00.000Z"
+        },
+        {
+          "item_count": 8,
+          "dated_item_count": 8,
+          "latest_item_at": "2026-11-24T23:30:00.000Z"
+        }
+      ]
+    }
+  ]
+}

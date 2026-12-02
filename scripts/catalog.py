@@ -185,7 +185,7 @@ def make_opml(catalog, pack):
     for tag, value in (
         ("title", title),
         ("dateCreated", catalog["generated_at"]),
-        ("dateModified", catalog["generated_at"]),
+        ("dateModified", catalog.get("modified_at", catalog["generated_at"])),
         ("ownerName", "Tidings RSS Community"),
         ("docs", "http://opml.org/spec2.opml"),
     ):
@@ -221,13 +221,17 @@ def summary_markdown(catalog):
     lines = [
         "# Catalog summary",
         "",
-        f"Generated and validated on **{catalog['generated_at']}** with **{catalog['validation']['engine']}**.",
+        f"Originally curated and validated on **{catalog['generated_at']}** with **{catalog['validation']['engine']}**.",
         "",
+    ]
+    if catalog.get("modified_at"):
+        lines.extend([f"Subscription URLs last updated on **{catalog['modified_at']}**.", ""])
+    lines.extend([
         "## Bundles",
         "",
         "| Bundle | Feeds |",
         "| --- | ---: |",
-    ]
+    ])
     for pack in PACKS:
         lines.append(f"| `{PACKS[pack][0]}` | {pack_counts[pack]} |")
     lines.extend(["", "## Complete collection by category", "", "| Category | Feeds |", "| --- | ---: |"])
