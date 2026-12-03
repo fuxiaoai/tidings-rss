@@ -151,11 +151,18 @@ def replace(path, content):
 
 def rendered(path, content):
     text = path.read_text(encoding="utf-8")
-    if START not in text or END not in text:
-        return text.rstrip() + "\n\n" + content + "\n"
-    before, rest = text.split(START, 1)
-    _old, after = rest.split(END, 1)
-    return before.rstrip() + "\n\n" + content + after
+    start = text.find(START)
+    end = text.find(END, start + len(START)) if start >= 0 else -1
+    if end >= 0:
+        before = text[:start].rstrip()
+        after = text[end + len(END):]
+    else:
+        if start >= 0 and END in text:
+            raise ValueError("not enough values to unpack (expected 2, got 1)")
+        before = text.rstrip()
+        after = "\n"
+    del text
+    return "".join((before, "\n\n", content, after))
 
 
 def main():
