@@ -19,9 +19,9 @@
   </p>
 </div>
 
-> **还没有阅读器？** [Tidings 2.0](https://github.com/fuxiaoai/tidings) 是这份目录的配套 RSS 阅读器，永久开源免费，不限订阅数量。首次打开，在空的本地阅读库里点 **一键导入精选 200**，14 个主题就会出现在侧栏。无需另下文件。
+> **还没有顺手的阅读器？** 试试配套的 **[Tidings 2.0](https://github.com/fuxiaoai/tidings)** —— **AI 原生、本地优先、永久开源免费（Apache 2.0）** 的桌面 RSS 阅读器，不限订阅数量、无需注册。首次打开空的本地阅读库，点一下 **一键导入精选 200**，14 个主题立刻就位，无需另下文件。
 >
-> [下载 Mac 版](https://tidings.info/#download) · [看看阅读界面](#用-tidings-阅读) · [查看源码](https://github.com/fuxiaoai/tidings)
+> [下载 Mac 版](https://tidings.info/#download) · [看看阅读界面](#用-tidings-阅读) · [开源仓库](https://github.com/fuxiaoai/tidings) · [官网](https://tidings.info/)
 
 第一次导入，建议直接选“精选 200”。它从 718 个全量源里留下大机构、长期创作者、官方一手内容和社区认可度较高的作者，14 个分类都有覆盖，导入后不用再面对几百个订阅逐一删减。
 
@@ -64,9 +64,9 @@ RSS 地址可能随时迁移或失效，所以目录会持续复查。发现漏�
 
 ## 用 Tidings 阅读
 
-**[Tidings 2.0](https://github.com/fuxiaoai/tidings) · 永久开源免费**　[Apple 芯片版](https://tidings.info/download/macos?arch=arm64) · [Intel 版](https://tidings.info/download/macos?arch=x64) · [使用与构建指南](https://github.com/fuxiaoai/tidings/blob/main/BUILDING.md)
+**[Tidings 2.0](https://github.com/fuxiaoai/tidings) · AI 原生 · 本地优先 · 永久开源免费（Apache 2.0）**　[Apple 芯片版](https://tidings.info/download/macos?arch=arm64) · [Intel 版](https://tidings.info/download/macos?arch=x64) · [构建指南](https://github.com/fuxiaoai/tidings/blob/main/BUILDING.md)
 
-早上想知道昨晚发布了什么，打开信息雷达，把同一件事的几篇报道放在一起读。通勤时听一集播客，晚上再翻出白天划下的那句话，带着上下文写进笔记。订阅源由你挑选，阅读清单里没有阅读器插入的推荐帖或信息流广告。
+越是快的时代，越要慢下来阅读。Tidings 把你所有想看的优质内容源聚合在一个安静的本地窗口里：早上打开信息雷达，几分钟扫清当日重点；通勤时听一集播客；读到金句随手划线、记想法或问 AI，不插广告，也没有算法信息流干扰。
 
 第一次用 Tidings，在空阅读库中点 **一键导入精选 200**，订阅会按分类加入本机并开始刷新。已有订阅或只想看其中一个主题，请下载上面的 OPML，再点 **＋ → 导入 OPML**。你也可以把这些清单导入其他兼容阅读器。
 
@@ -964,3 +964,11 @@ AI 功能由你自行配置的模型服务提供，服务商可能另行收费�
 - [RSSHub](https://github.com/DIYgod/RSSHub)：为没有原生 RSS 的网站生成订阅源。
 - [awesome-rss-feeds](https://github.com/plenaryapp/awesome-rss-feeds)：按主题整理的公开 RSS 目录。
 - [awesome-rsshub-routes](https://github.com/JackyST0/awesome-rsshub-routes)：RSSHub 路由与实例参考。
+
+## 友链
+
+本目录由 **拂晓（Fuxiao / [@fuxiaoai](https://github.com/fuxiaoai)）** 维护。
+
+- [Tidings](https://github.com/fuxiaoai/tidings) · [官网](https://tidings.info/)：AI 原生、本地优先、永久开源免费的桌面 RSS 阅读器（Apache 2.0）
+- [拂晓个人主页](https://fxapp.cc/)：拂晓（Fuxiao）的个人网站，记录独立产品与 AI 工程实践
+- [DirDeck](https://dirdeck.com/)：更好用的 Mac 文件管理软件（标签页、双栏工作区、本地闪电搜索与批量处理）

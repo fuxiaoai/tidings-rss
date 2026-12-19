@@ -12,9 +12,9 @@
   </p>
 </div>
 
-> **Need a reader?** [Tidings 2.0](https://github.com/fuxiaoai/tidings/blob/main/README.en.md) is our companion RSS reader. It’s free and open source forever, with no feed limit. Open an empty local library and click **Import the Top 200** to start with all 14 topics. No separate file needed.
+> **Looking for a reader?** Try **[Tidings 2.0](https://github.com/fuxiaoai/tidings/blob/main/README.en.md)** — our **AI-native, local-first**, forever free & open-source (Apache 2.0) desktop RSS reader with unlimited feeds and no account required. Open an empty local library and click **Import the Top 200** to start with all 14 topics immediately.
 >
-> [Download for Mac](https://tidings.info/#download) · [See the reader](#read-with-tidings) · [Source code](https://github.com/fuxiaoai/tidings)
+> [Download for Mac](https://tidings.info/#download) · [See the reader](#read-with-tidings) · [Source code](https://github.com/fuxiaoai/tidings) · [Website](https://tidings.info/)
 
 For a first import, choose the Top 200. It keeps established publishers, long-running independent writers, first-party sources, and authors with strong community recognition from the 718-source directory. All 14 categories are represented, without leaving you hundreds of subscriptions to prune.
 
@@ -57,9 +57,9 @@ Feeds move and disappear, so the directory is checked regularly. If a source is 
 
 ## Read with Tidings
 
-**[Tidings 2.0](https://github.com/fuxiaoai/tidings/blob/main/README.en.md) · Free and open source forever** · [Apple Silicon](https://tidings.info/download/macos?arch=arm64) · [Intel](https://tidings.info/download/macos?arch=x64) · [Build guide](https://github.com/fuxiaoai/tidings/blob/main/BUILDING.md#english)
+**[Tidings 2.0](https://github.com/fuxiaoai/tidings/blob/main/README.en.md) · AI-Native · Local-First · Free & Open Source Forever (Apache 2.0)** · [Apple Silicon](https://tidings.info/download/macos?arch=arm64) · [Intel](https://tidings.info/download/macos?arch=x64) · [Build guide](https://github.com/fuxiaoai/tidings/blob/main/BUILDING.md#english)
 
-Catch up over coffee with Radar, which groups different takes on the same story. Listen to a podcast on your commute. Later, jump from a highlight back to the paragraph that made you stop and think. You choose the sources. Tidings adds no sponsored posts or algorithmic recommendations.
+In a faster world, slow down and read what matters. Tidings brings every high-signal source you follow into one calm local-first window: catch up with AI Radar, listen to podcasts while browsing, highlight passages, and ask AI in context—with no sponsored posts or algorithmic feed noise.
 
 Click **Import the Top 200** in an empty Tidings library to add the grouped feeds locally and start refreshing. Already have subscriptions or prefer a single topic? Download an OPML bundle above and choose **+ → Import OPML**. Any compatible RSS reader can also use these files.
 
@@ -957,3 +957,11 @@ This project publishes public feed endpoints and original catalog metadata, not 
 - [RSSHub](https://github.com/DIYgod/RSSHub)
 - [awesome-rss-feeds](https://github.com/plenaryapp/awesome-rss-feeds)
 - [awesome-rsshub-routes](https://github.com/JackyST0/awesome-rsshub-routes)
+
+## Friends
+
+Maintained by **Fuxiao (拂晓 / [@fuxiaoai](https://github.com/fuxiaoai))**.
+
+- [Tidings](https://github.com/fuxiaoai/tidings/blob/main/README.en.md) · [Website](https://tidings.info/): AI-native, local-first, forever free & open-source desktop RSS reader (Apache 2.0)
+- [Fuxiao Personal Site](https://fxapp.cc/): Independent macOS / iOS apps and AI engineering notes by Fuxiao
+- [DirDeck](https://dirdeck.com/): A better macOS file manager with tabs, dual-pane workspace, archive preview, and batch tools
