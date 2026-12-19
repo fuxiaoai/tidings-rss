@@ -19,6 +19,10 @@
   </p>
 </div>
 
+> **还没有阅读器？** [Tidings 2.0](https://github.com/fuxiaoai/tidings) 是这份目录的配套 RSS 阅读器，永久开源免费，不限订阅数量。首次打开，在空的本地阅读库里点 **一键导入精选 200**，14 个主题就会出现在侧栏。无需另下文件。
+>
+> [下载 Mac 版](https://tidings.info/#download) · [看看阅读界面](#用-tidings-阅读) · [查看源码](https://github.com/fuxiaoai/tidings)
+
 第一次导入，建议直接选“精选 200”。它从 718 个全量源里留下大机构、长期创作者、官方一手内容和社区认可度较高的作者，14 个分类都有覆盖，导入后不用再面对几百个订阅逐一删减。
 
 精选包兼顾中文和英文内容，覆盖 AI、工程、安全、科技媒体、周刊、科研、新闻、产品、商业、博客、社区、文化、视频和播客。想把某个方向看得更全，可以继续选下面的主题包；“综合全集”更适合收藏和二次整理。
@@ -60,11 +64,13 @@ RSS 地址可能随时迁移或失效，所以目录会持续复查。发现漏�
 
 ## 用 Tidings 阅读
 
-**官网：[tidings.info](https://tidings.info/)**
+**[Tidings 2.0](https://github.com/fuxiaoai/tidings) · 永久开源免费**　[Apple 芯片版](https://tidings.info/download/macos?arch=arm64) · [Intel 版](https://tidings.info/download/macos?arch=x64) · [使用与构建指南](https://github.com/fuxiaoai/tidings/blob/main/BUILDING.md)
 
-Tidings 目前提供 macOS 版，支持 macOS 12 及以上。
+早上想知道昨晚发布了什么，打开信息雷达，把同一件事的几篇报道放在一起读。通勤时听一集播客，晚上再翻出白天划下的那句话，带着上下文写进笔记。订阅源由你挑选，阅读清单里没有阅读器插入的推荐帖或信息流广告。
 
-这些 OPML 可以导入任何兼容阅读器。如果准备直接导入整套目录，推荐使用 Tidings：它会保留合集中的分类，RSS、Atom、JSON Feed、视频订阅和社区内容也能放在同一个资料库里阅读。
+第一次用 Tidings，在空阅读库中点 **一键导入精选 200**，订阅会按分类加入本机并开始刷新。已有订阅或只想看其中一个主题，请下载上面的 OPML，再点 **＋ → 导入 OPML**。你也可以把这些清单导入其他兼容阅读器。
+
+Mac 版支持 macOS 12 及以上。下载包未经 Apple 公证，系统可能阻止打开。可查看[版本说明与校验值](https://github.com/fuxiaoai/tidings/releases/latest)。
 
 [![在 Tidings 中导入 RSS 合集](https://cdn.jsdelivr.net/gh/fuxiaoai/tidings-rss@v1.1.0/assets/tidings-import-news-research.png)](assets/tidings-import-news-research.png)
 
@@ -92,9 +98,9 @@ Tidings 是一款 AI 原生 RSS 阅读器。面对每天积下来的未读文章
 
 外文内容由 AI 逐段生成译文，原文和译文交错显示，阅读时不用在原文、翻译工具和阅读器之间来回切换。
 
-读完之后，内容也不必留在应用里。激活 Pro 后可以无限量导出 Markdown，或直接写入 Obsidian，并可选择把 AI 总结一并写入；PDF 导出永久免费。
+选中文字写下想法，或把整篇文章导出为 Markdown、PDF，直接保存到 Obsidian 也可以。
 
-AI 能力由你选择的独立 Provider 提供，可能需要自己的账号、API Key 或单独付费。Tidings Pro 只解锁软件功能，不包含模型用量。功能与授权范围以[官网](https://tidings.info/)当前页面为准。
+AI 功能由你自行配置的模型服务提供，服务商可能另行收费。订阅、阅读、划线和导出都无需配置 AI。
 
 | AI 文章总结 | 针对文章追问 |
 | :---: | :---: |

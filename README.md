@@ -12,6 +12,10 @@
   </p>
 </div>
 
+> **Need a reader?** [Tidings 2.0](https://github.com/fuxiaoai/tidings/blob/main/README.en.md) is our companion RSS reader. It’s free and open source forever, with no feed limit. Open an empty local library and click **Import the Top 200** to start with all 14 topics. No separate file needed.
+>
+> [Download for Mac](https://tidings.info/#download) · [See the reader](#read-with-tidings) · [Source code](https://github.com/fuxiaoai/tidings)
+
 For a first import, choose the Top 200. It keeps established publishers, long-running independent writers, first-party sources, and authors with strong community recognition from the 718-source directory. All 14 categories are represented, without leaving you hundreds of subscriptions to prune.
 
 The Top 200 balances Chinese and English sources across AI, engineering, security, technology media, newsletters, research, news, product, business, blogs, communities, culture, video, and podcasts. Use a topic bundle when you want more depth, or the complete collection when you want an archive to organize yourself.
@@ -53,11 +57,13 @@ Feeds move and disappear, so the directory is checked regularly. If a source is 
 
 ## Read with Tidings
 
-**Website: [tidings.info](https://tidings.info/)**
+**[Tidings 2.0](https://github.com/fuxiaoai/tidings/blob/main/README.en.md) · Free and open source forever** · [Apple Silicon](https://tidings.info/download/macos?arch=arm64) · [Intel](https://tidings.info/download/macos?arch=x64) · [Build guide](https://github.com/fuxiaoai/tidings/blob/main/BUILDING.md#english)
 
-Tidings is currently available for macOS 12 and later.
+Catch up over coffee with Radar, which groups different takes on the same story. Listen to a podcast on your commute. Later, jump from a highlight back to the paragraph that made you stop and think. You choose the sources. Tidings adds no sponsored posts or algorithmic recommendations.
 
-Any compatible reader can import these files. Tidings is the recommended reader for importing the complete directory: it preserves the OPML groups and keeps RSS, Atom, JSON Feed, video subscriptions, and supported community threads in one library.
+Click **Import the Top 200** in an empty Tidings library to add the grouped feeds locally and start refreshing. Already have subscriptions or prefer a single topic? Download an OPML bundle above and choose **+ → Import OPML**. Any compatible RSS reader can also use these files.
+
+Mac downloads require macOS 12 or later. The builds are not notarized by Apple and macOS may block them. See the [release notes and checksums](https://github.com/fuxiaoai/tidings/releases/latest).
 
 [![RSS bundles imported into Tidings](https://cdn.jsdelivr.net/gh/fuxiaoai/tidings-rss@v1.1.0/assets/tidings-import-news-research.png)](assets/tidings-import-news-research.png)
 
@@ -85,9 +91,9 @@ Tidings is an AI-native RSS reader. When unread articles pile up, AI Radar group
 
 For foreign-language reading, AI generates translations paragraph by paragraph and places them alongside the source text.
 
-After reading, activated Pro users can export unlimited Markdown or write directly to Obsidian, with the option to include the AI summary; PDF export remains free.
+Save a thought as you read, export the article as Markdown or PDF, or send it straight to your Obsidian vault.
 
-AI features use an independent AI provider selected by the user, which may require its own account, API key, or separate payment. The Tidings Pro license unlocks the software features; it does not include model usage. See the [website](https://tidings.info/) for current features and licensing.
+AI features use your chosen provider, which may charge for usage. Subscriptions, reading, highlights and exports work without AI.
 
 | AI article summary | Ask the current article |
 | :---: | :---: |
