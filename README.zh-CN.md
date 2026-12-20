@@ -70,7 +70,7 @@ RSS 地址可能随时迁移或失效，所以目录会持续复查。发现漏�
 
 第一次用 Tidings，在空阅读库中点 **一键导入精选 200**，订阅会按分类加入本机并开始刷新。已有订阅或只想看其中一个主题，请下载上面的 OPML，再点 **＋ → 导入 OPML**。你也可以把这些清单导入其他兼容阅读器。
 
-Mac 版支持 macOS 12 及以上。下载包未经 Apple 公证，系统可能阻止打开。可查看[版本说明与校验值](https://github.com/fuxiaoai/tidings/releases/latest)。
+Mac 版支持 macOS 12 及以上。官方安装包已通过 Apple 公证。可查看[版本说明与校验值](https://github.com/fuxiaoai/tidings/releases/latest)。
 
 [![在 Tidings 中导入 RSS 合集](https://cdn.jsdelivr.net/gh/fuxiaoai/tidings-rss@v1.1.0/assets/tidings-import-news-research.png)](assets/tidings-import-news-research.png)
 

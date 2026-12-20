@@ -63,7 +63,7 @@ In a faster world, slow down and read what matters. Tidings brings every high-si
 
 Click **Import the Top 200** in an empty Tidings library to add the grouped feeds locally and start refreshing. Already have subscriptions or prefer a single topic? Download an OPML bundle above and choose **+ → Import OPML**. Any compatible RSS reader can also use these files.
 
-Mac downloads require macOS 12 or later. The builds are not notarized by Apple and macOS may block them. See the [release notes and checksums](https://github.com/fuxiaoai/tidings/releases/latest).
+Mac downloads require macOS 12 or later. The official Mac builds are signed and notarized by Apple. See the [release notes and checksums](https://github.com/fuxiaoai/tidings/releases/latest).
 
 [![RSS bundles imported into Tidings](https://cdn.jsdelivr.net/gh/fuxiaoai/tidings-rss@v1.1.0/assets/tidings-import-news-research.png)](assets/tidings-import-news-research.png)
 
